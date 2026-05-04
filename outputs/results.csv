@@ -1,0 +1,8 @@
+Resume,Score,Matched Skills,Missing Skills,Experience (Years),Status
+resume1.txt,0.637,"excel, power bi, sql, python, numpy, pandas","machine learning, data analysis",4,Shortlisted
+resume7.txt,0.577,"power bi, sql, python, numpy, machine learning, pandas","excel, data analysis",6,Rejected
+resume2.txt,0.539,"sql, excel, python, data analysis","numpy, machine learning, power bi, pandas",3,Shortlisted
+resume3.txt,0.397,"excel, power bi","data analysis, sql, python, numpy, machine learning, pandas",5,Rejected
+resume6.txt,0.237,,"excel, data analysis, power bi, sql, python, numpy, machine learning, pandas",5,Rejected
+resume5.txt,0.228,,"excel, data analysis, power bi, sql, python, numpy, machine learning, pandas",3,Rejected
+resume4.txt,0.202,"sql, excel","data analysis, power bi, python, numpy, machine learning, pandas",0,Rejected

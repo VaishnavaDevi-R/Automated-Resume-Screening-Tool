@@ -1,0 +1,9 @@
+Name: Ankit Singh
+
+Senior Data Scientist with 6 years experience.
+
+Skills:
+Python, SQL, Machine Learning, Deep Learning, Pandas, NumPy, Power BI
+
+Experience:
+Built ML models, dashboards, and advanced analytics systems.

@@ -1,0 +1,35 @@
+Job Title: Data Analyst
+
+Company Overview:
+We are looking for a detail-oriented and analytical Data Analyst to join our team. The ideal candidate will have strong problem-solving skills and the ability to work with large datasets to generate actionable insights.
+
+Job Summary:
+The Data Analyst will be responsible for collecting, processing, and analyzing data to support business decision-making. The candidate should be proficient in data visualization and reporting tools.
+
+Required Skills:
+- Python
+- SQL
+- Excel
+- Power BI
+- Data Analysis
+- Data Visualization
+
+Experience:
+- Minimum 2+ years of experience in data analysis, business analytics, or a related field
+
+Responsibilities:
+- Collect, clean, and analyze large datasets
+- Develop dashboards and reports using Power BI or similar tools
+- Perform exploratory data analysis (EDA)
+- Identify trends, patterns, and insights from data
+- Collaborate with cross-functional teams to support business decisions
+
+Preferred Qualifications:
+- Experience with Machine Learning
+- Knowledge of Pandas and NumPy
+- Familiarity with statistical analysis
+
+Soft Skills:
+- Strong communication skills
+- Problem-solving mindset
+- Attention to detail

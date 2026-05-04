@@ -1,0 +1,9 @@
+Name: Rahul Verma
+
+Data Analyst with 3 years of experience.
+
+Skills:
+Python, SQL, Excel, Data Analysis
+
+Experience:
+Handled datasets, created reports, and performed analysis.

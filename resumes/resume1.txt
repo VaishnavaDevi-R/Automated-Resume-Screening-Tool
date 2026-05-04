@@ -1,0 +1,9 @@
+Name: Priya Sharma
+
+I am a Data Analyst with 4 years of experience.
+
+Skills:
+Python, SQL, Excel, Power BI, Pandas, NumPy, Data Visualization
+
+Experience:
+Worked on dashboards, reporting, and business analytics projects.
